@@ -1,0 +1,9 @@
+
+    A[Início] --> B{Inicializar variável 'i' como 1};
+    B --> C{Repetir enquanto 'i' for <= 10};
+    C --> |Sim| D{Calcular a dezena do resultado: dezena = i - 1};
+    D --> E{Calcular a unidade do resultado: unidade = 10 - i};
+    E --> F{Mostrar resultado: dezena e unidade};
+    F --> G{Incrementar 'i' em 1};
+    G --> C;
+    C --> |Não| H[Fim];

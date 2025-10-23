@@ -1,0 +1,12 @@
+INÍCIO
+  // Declaração das variáveis
+  VAR
+    i, dezena, unidade : INTEIRO
+
+  // Estrutura de repetição para gerar a tabuada
+  PARA i DE 1 ATÉ 10 FAÇA
+    dezena <- i - 1
+    unidade <- 10 - i
+    ESCREVER dezena + " e " + unidade
+  FIM PARA
+FIM
